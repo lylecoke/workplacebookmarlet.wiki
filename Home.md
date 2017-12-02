@@ -1,5 +1,7 @@
 Welcome to the Workplace bookmarlet wiki!
 
+_**Make is ridiculously easy to post any web page to Workplace!**_
+
 This Wiki page contains a Bookmarklet that once dragged to your Bookmarks bar allows you to post any web page to Workplace. Just click and drag the Workplace image below to your Bookmarks bar.
 
 <a href="javascript:(function(){
