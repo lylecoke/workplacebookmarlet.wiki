@@ -27,7 +27,7 @@ Dec 02, 2017
 <li><a href="javascript:var%20d=document,f='http://www.facebook.com/share',l=d.location,e=encodeURIComponent,p='.php?src=bm&amp;v=4&amp;i=1250537391&amp;u='+e(l.href)+'&amp;t='+e(d.title);1;try%7Bif%20(!/%5E(.*.)?facebook.%5B%5E.%5D*%24/.test(l.host))throw(0);share_internal_bookmarklet(p)%7Dcatch(z)%20%7Ba=function()%20%7Bif%20(!window.open(f+'r'+p,'sharer','toolbar=0,status=0,resizable=1,width=626,height=436'))l.href=f+p%7D;if%20(/Firefox/.test(navigator.userAgent))setTimeout(a,0);else%7Ba()%7D%7Dvoid(0)"><strong>Facebook</strong></a> &ndash; Share links in Facebook.</li>
 
 <a href="javascript:(function(){
-    url = 'https://work.facebook.com/sharer.php?display=popup&u=' + window.location.href;
+    url = 'https://work.facebook.com/sharer.php?display=popup&u='+window.location.href;
     options = 'toolbar=0,status=0,resizable=1,width=626,height=436';
     window.open(url,'sharer',options);
 })();">Workplace</a> <br> Drag me to your bookmarks bar
