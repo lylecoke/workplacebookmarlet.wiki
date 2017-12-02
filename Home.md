@@ -18,3 +18,4 @@ The Coca-Cola Company
 
 Dec 02, 2017
 
+![](https://github.com/lylecoke/workplacebookmarlet/blob/master/coca-cola-christmas.jpg)
