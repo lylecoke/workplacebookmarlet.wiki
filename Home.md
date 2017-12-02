@@ -8,6 +8,8 @@ Create a new bookmark and copy the javascript below to the bookmark URL.
 
 `javascript:(function(){url='https://work.facebook.com/sharer.php?display=popup&u='+window.location.href;options='toolbar=0,status=0,resizable=1,width=626,height=436';window.open(url,'sharer',options);})();`
 
+[Link to Workplace Bookmarklert code](https://github.com/lylecoke/workplacebookmarlet)
+
 
 Lyle Edwards<br>
 Enterprise Architect<br>
