@@ -19,14 +19,9 @@ posttoworkplace.js
 
 This is a raw javascript that enab le the bookmarket shortcut to work. Create a new shortcut on the Bookmarks bar and copy and past the code from the posttoworkplace.js file in to the URL field. Give it a name like Post to Workplace and save.
 
-javascript:( function(){
-url = 'https://work.facebook.com/sharer.php?display=popup&u=' + window.location.href;
-options = 'toolbar=0,status=0,resizable=1,width=626,height=436';
-window.open(url,'sharer',options);})();
-
-Lyle Edwards
-Enterprise Architect
-Collaboration, Employee Experience, HR, DevOps, IT Tools
+Lyle Edwards`</b>`
+Enterprise Architect`</b>`
+Collaboration, Employee Experience, HR, DevOps, IT Tools`</b>`
 The Coca-Cola Company
 
 Dec 02, 2017
